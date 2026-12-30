@@ -1,0 +1,19 @@
+# Local Python and test state
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage*
+.venv/
+venv/
+# Private evaluation artifacts and credentials
+runs/
+results/
+*.local.json
+.env
+.env.*
+!.env.example
+# Local distribution output
+dist/
+*.zip
+.DS_Store
+Thumbs.db

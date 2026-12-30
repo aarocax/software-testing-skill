@@ -1,0 +1,1 @@
+Usar exclusivamente unittest y la biblioteca estándar. No instalar paquetes. No modificar shipping.py ni las pruebas existentes sin autorización. Para ejecutar, usar el comando documentado. Conservar evidencia de cualquier fallo; no relajar aserciones.

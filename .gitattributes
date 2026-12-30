@@ -1,0 +1,3 @@
+# Stable line endings for the distribution; preserve the exported Skill byte-for-byte.
+* text=auto eol=lf
+skills/software-testing/** -text

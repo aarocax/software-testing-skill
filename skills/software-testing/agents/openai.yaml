@@ -1,0 +1,14 @@
+interface:
+  display_name: Software Testing
+  short_description: Ingeniería de testing y QA de nivel avanzado
+  default_prompt: Usa $software-testing para analizar el alcance, seleccionar técnicas
+    de prueba y justificar la cobertura con evidencias.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
