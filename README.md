@@ -95,6 +95,8 @@ La validación comprueba frontmatter, nombre y tamaño, metadatos, siete referen
 
 [GitHub Actions](.github/workflows/ci.yml) ejecuta estas comprobaciones en push a main/master, tags v*, pull request y ejecución manual, en Python 3.11, 3.12 y 3.13. Usa permisos de lectura, credenciales no persistentes y acciones fijadas por SHA. No requiere claves de API, no llama a modelos ni publica releases automáticamente. La primera ejecución real se producirá cuando se suba y habilite el repositorio. [Dependabot](.github/dependabot.yml) propone actualizaciones mensuales de acciones y dependencias.
 
+The pull request's Checks tab shows the result and logs for each run.
+
 ## Evaluaciones de comportamiento
 
 La batería v1.0.0 incluye **15 casos y 60 criterios**, basados en la evaluación de V9 y ampliados para repositorios, pairwise, ejecución, diagnóstico y ayuda. Los materiales de evaluación no se instalan con la Skill.
